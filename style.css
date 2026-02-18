@@ -287,11 +287,12 @@
             box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
         }
         
-        .featured-img {
+        .featured-img,
+        .gallery-img {
             height: 200px;
-            background-color: #ddd;
             background-size: cover;
             background-position: center;
+            background-repeat: no-repeat; 
         }
         
         .featured-content {
